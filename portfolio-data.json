@@ -1,0 +1,128 @@
+{
+  "owner": {
+    "brandName": "CATRIEL de Biase",
+    "accentFirstLetter": true,
+    "showTrailingDot": true,
+    "pageTitle": "Catriel de Biase — Edge AI for New Space",
+    "copyrightYear": "2026",
+    "copyrightText": "All rights reserved."
+  },
+  "navigation": {
+    "aboutMe": "About Me",
+    "projects": "Projects",
+    "myVision": "My Vision",
+    "myCv": "My CV",
+    "cvFile": "MyCV.pdf",
+    "contactMe": "Contact Me"
+  },
+  "hero": {
+    "titleLines": [
+      "INTELLIGENCE",
+      "IN ORBIT"
+    ],
+    "subtitle": "Where silicon meets the cosmos — engineering quantized, ultra-low-power Edge AI that empowers spacecraft to see, decide, and act autonomously beyond Earth's horizon.",
+    "primaryButtonText": "Explore My Portfolio",
+    "secondaryButtonText": "Contact Me",
+    "profileImage": "assets/cv_personal_image_nobg_left.png",
+    "backgroundImage": "assets/Earth_from_space.jpg",
+    "metrics": [
+      {
+        "value": "4",
+        "suffix": "+",
+        "label": "Years in Space & Edge AI"
+      },
+      {
+        "value": "1",
+        "suffix": "st",
+        "label": "ESA OrbitalAI Challenge Winner"
+      },
+      {
+        "value": "110",
+        "suffix": "/110",
+        "label": "M.Sc. Computer Engineering"
+      }
+    ]
+  },
+  "aboutMe": {
+    "eyebrow": "ABOUT ME",
+    "headingLines": [
+      "Bringing AI",
+      "To The Final Frontier"
+    ],
+    "paragraphs": [
+      "I am Catriel de Biase, an AI Embedded Software Engineer driven by a simple yet audacious conviction: the next leap in space exploration will not be decided on the ground, but directly on board—inside radiation-hardened silicon orbiting hundreds of kilometers above us.",
+      "From winning the ESA OrbitalAI Challenge with an edge-compute testbed aboard the International Space Station to quantizing deep neural networks for Xilinx Versal ACAP and next-generation avionics, I bridge Data Science and Embedded Systems so spacecraft can think in real time at the edge of space."
+    ],
+    "ctaText": "Get In Touch",
+    "profileImage": "assets/sar_image.png",
+    "backgroundImage": "assets/Convergence.jpeg"
+  },
+  "projects": {
+    "eyebrow": "SELECTED WORK",
+    "heading": "Projects",
+    "backgroundImage": "assets/satellite.jpg",
+    "items": [
+      {
+        "titolo": "Complex-Valued NN Porting to Edge DPU (Internal R&D — TASI)",
+        "inizio": "05/2026",
+        "fine": "Present",
+        "descrizione": "Smart porting of a Complex-Valued Neural Network (classification and regression for signal processing) into a hardware-compliant Real DPU network on Xilinx Versal, formalizing the Complex-to-Real conversion and unsupported ops into a structured framework."
+      },
+      {
+        "titolo": "On-Board Deep Learning for Automated FDIR (ESA — TASI)",
+        "inizio": "01/2026",
+        "fine": "05/2026",
+        "descrizione": "Integrating on-board deep learning algorithms to enhance and automate Fault Detection, Isolation and Recovery (FDIR), adapting and tuning avionics software for next-generation AI workloads."
+      },
+      {
+        "titolo": "ISOLDE — AI Porting Toolchain on PULP Platform (EU Consortium — TASI)",
+        "inizio": "09/2025",
+        "fine": "Present",
+        "descrizione": "Analyzed the newly designed PULP platform to adapt the AI porting toolchain developed by PoliTo and led the application on-board software development."
+      },
+      {
+        "titolo": "DIEPU — Adaptive Compute Acceleration Platform (ESA GSTP — TASI)",
+        "inizio": "01/2024",
+        "fine": "Present",
+        "descrizione": "Configured and verified a custom Xilinx Versal ACAP platform for on-board ML inference; quantized and fine-tuned AI topologies with Vitis AI for DPU compatibility and built the System HPC SoC application management framework."
+      },
+      {
+        "titolo": "IMAGIN-e — ESA OrbitalAI Challenge Winner (R&D&T SW Dept. — TASI)",
+        "inizio": "06/2024",
+        "fine": "12/2024",
+        "descrizione": "Won the ESA OrbitalAI Challenge by deploying an edge-compute testbed aboard the International Space Station (ISS) with visible and hyperspectral sensors, implementing on-board AI for autonomous Earth Observation."
+      },
+      {
+        "titolo": "Versal ACAP VCK190 & Post-Quantum Cryptography Falcon (Internal Research — TASI)",
+        "inizio": "06/2022",
+        "fine": "03/2023",
+        "descrizione": "Characterized the Xilinx Versal ACAP VCK190 platform against Myriad 2, and implemented and tested the NIST Post-Quantum Cryptography Falcon signature algorithm on a GR740 platform."
+      },
+      {
+        "titolo": "ProMISE — Satellite SAR Ship Detection on Edge (DONI — TASI)",
+        "inizio": "11/2021",
+        "fine": "06/2022",
+        "descrizione": "Developed and optimized a Satellite SAR Ship Detection pipeline (SAR preprocessing, ship detection, and AIS correlation) using YOLO v3 on Nvidia Jetson Nano, reducing latency, memory footprint, and RAM usage."
+      }
+    ]
+  },
+  "vision": {
+    "heading": "VISION",
+    "bannerImage": "assets/AureaSection.jpeg",
+    "leadTitle": "Why Edge AI is the Heartbeat of the New Space Era",
+    "highlightWord": "Edge AI",
+    "paragraphs": [
+      "Every second a satellite waits to downlink raw gigabytes to Earth is a missed opportunity—an uncaptured wildfire, a shifting ocean current, a critical orbital anomaly. In the New Space economy, bandwidth is finite, latency is unforgiving, and true autonomy begins when intelligence moves from ground stations into orbit.",
+      "By compressing complex neural architectures into lean, deterministic, hardware-compliant models on embedded accelerators, Edge AI turns passive orbiting sensors into resilient, self-reliant explorers—unlocking real-time Earth Observation, autonomous FDIR, and a future where humanity's reach into space is guided by intelligence at the edge."
+    ]
+  },
+  "contactMe": {
+    "eyebrow": "GET IN TOUCH",
+    "heading": "Contact Me",
+    "subtitle": "Open to New Space missions, Edge AI architectures, and embedded avionics collaborations.",
+    "emailLabel": "Email",
+    "email": "catriel.debiase@gmail.com",
+    "phoneLabel": "Phone",
+    "phone": "+39 349 626 2736"
+  }
+}
